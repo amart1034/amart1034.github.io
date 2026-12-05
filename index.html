@@ -115,9 +115,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--g);outline-offset:3
     <article class="card" id="proj-aloha">
       <div class="media"><video controls playsinline preload="metadata" poster="aloha-demo-poster.jpg" aria-label="Demo video of the ALOHA follower arm tracking a toy vehicle"><source src="aloha-demo.mp4" type="video/mp4"></video></div>
       <div class="tx"><p class="note">Latest demo of current progress, December 2026</p><h3>ALOHA auto-track follower arms</h3>
-        <p>A ROS 2 project from the REAL Lab that makes a Mobile ALOHA follower arm track a moving toy vehicle. An overhead Intel RealSense camera and a YOLOv8 detector locate the object, the detection is transformed into the arm's base frame, and MoveIt 2 compares inverse-kinematics solutions and scores candidate paths before the arm moves.</p>
+        <p>A ROS 2 project from the REAL Lab that makes a Mobile ALOHA follower arm track a moving toy vehicle. An overhead Intel RealSense camera and a YOLOv8 detector locate the object, and the detection is transformed into the arm's base frame so the arm can move to it.</p>
         <p>Includes an RViz preview mode that plans paths without moving the motors, and a safe return-to-rest on shutdown. Built with the lab team and in active development. The video is the most up-to-date demo of the arm's progress.</p>
-        <ul class="tags"><li>ROS 2</li><li>MoveIt 2</li><li>YOLOv8</li><li>Intel RealSense</li><li>Python</li><li>RViz</li></ul>
+        <ul class="tags"><li>ROS 2</li><li>YOLOv8</li><li>Intel RealSense</li><li>Python</li><li>RViz</li></ul>
         <div class="links"><a class="btn" href="https://github.com/VigneshT24/ALOHA-auto-track-follower-arms" target="_blank" rel="noopener">View on GitHub</a></div>
       </div>
     </article>
@@ -212,7 +212,7 @@ const jobs=[
  {role:"Research Assistant",org:"Robotics and Explainable AI Lab (REAL), UC Riverside",when:"Oct 2026 to present",
   proj:"ALOHA auto-track follower arms",link:"#proj-aloha",
   text:"I'm part of the team giving the Mobile ALOHA robot vision-guided arm control. My focus is perception: fusing YOLOv8 detections with RGB-D depth, and calibrating multiple cameras into the robot's base frame, so the motion planner receives accurate 3D targets. In testing, the arm now follows a moving toy vehicle.",
-  tags:["YOLOv8","RGB-D","Camera calibration","ROS 2","MoveIt 2"]},
+  tags:["YOLOv8","RGB-D","Camera calibration","ROS 2"]},
  {role:"Embedded Systems Engineer",org:"ACM at UCR, Robotics Team",when:"Sep 2026 to present",
   proj:"Autonomous target-tracking gimbal",
   text:"Building the control system for a camera gimbal that keeps a moving target centered on its own. I'm writing ESP32 firmware that takes the vision system's target error and runs PID loops to drive the motors smoothly with minimal overshoot.",
