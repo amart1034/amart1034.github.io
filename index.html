@@ -58,10 +58,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--g);outline-offset:3
 .hero .role{font:600 clamp(18px,2vw,21px) "Inter Tight",sans-serif;color:var(--g);margin:12px 0 22px}
 .hero p{max-width:66ch;margin:0 0 28px;color:var(--mute);font-size:17px}
 .hs{display:grid;gap:10px;margin:0 0 30px;max-width:900px}
-.hs div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.hs b{font:600 13px Inter,sans-serif;color:var(--g);width:84px;flex:none}
+.hs div{display:flex;flex-wrap:wrap;gap:6px;align-items:center;position:relative;padding-left:64px}
+.hs b{font:600 13px Inter,sans-serif;color:var(--g);position:absolute;left:0;top:4px}
 .hs span{font-size:13px;padding:3px 10px;border-radius:6px;background:var(--gs);white-space:nowrap}
-@media(max-width:600px){.hs b{width:100%}}
+@media(max-width:600px){.hs div{padding-left:0}.hs b{position:static;width:100%}}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 </style>
 <section class="hero" id="home"><div class="wrap">
